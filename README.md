@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.jpg" alt="Ines Karlina - Backend and Fullstack Developer" width="100%" />
+<img src="./assets/Banner.png" alt="Ines Karlina - Backend and Fullstack Developer" width="100%" />
 
 # Ines Karlina
 
 [![GitHub](https://img.shields.io/badge/GitHub-ineskarlina15-181717?style=flat-square&logo=github)](https://github.com/ineskarlina15)
 [![Email](https://img.shields.io/badge/Email-nesikarlina344%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:nesikarlina344@gmail.com)
-[![Arcade](https://img.shields.io/badge/Play-Developer_Arcade-0969DA?style=flat-square&logo=github&logoColor=white)](https://ineskarlina15.github.io/github-arcade/)
+<!-- [![Arcade](https://img.shields.io/badge/Play-Developer_Arcade-0969DA?style=flat-square&logo=github&logoColor=white)](https://ineskarlina15.github.io/github-arcade/) -->
 ![Profile Views](https://komarev.com/ghpvc/?username=ineskarlina15&style=flat-square&color=0969da)
 
 </div>
