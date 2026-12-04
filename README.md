@@ -1,12 +1,11 @@
 <div align="center">
 
+<img src="./assets/banner.jpg" alt="Ines Karlina - Backend and Fullstack Developer" width="100%" />
+
 # Ines Karlina
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=600&lines=Junior+Backend+%26+Fullstack+Developer;Go%2C+Java%2C+JavaScript+%26+React;Aspiring+Software+Engineer)](https://git.io/typing-svg)
-
-Building backend services, databases, and fullstack web applications.
-
 [![GitHub](https://img.shields.io/badge/GitHub-ineskarlina15-181717?style=flat-square&logo=github)](https://github.com/ineskarlina15)
+[![Email](https://img.shields.io/badge/Email-nesikarlina344%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:nesikarlina344@gmail.com)
 [![Arcade](https://img.shields.io/badge/Play-Developer_Arcade-0969DA?style=flat-square&logo=github&logoColor=white)](https://ineskarlina15.github.io/github-arcade/)
 ![Profile Views](https://komarev.com/ghpvc/?username=ineskarlina15&style=flat-square&color=0969da)
 
