@@ -1,25 +1,19 @@
 <div align="center">
-
-<img src="./assets/Banner.png" alt="Ines Karlina - Backend and Fullstack Developer" width="100%" />
-
-# Ines Karlina
-
-[![GitHub](https://img.shields.io/badge/GitHub-ineskarlina15-181717?style=flat-square&logo=github)](https://github.com/ineskarlina15)
-[![Email](https://img.shields.io/badge/Email-nesikarlina344%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:nesikarlina344@gmail.com)
-<!-- [![Arcade](https://img.shields.io/badge/Play-Developer_Arcade-0969DA?style=flat-square&logo=github&logoColor=white)](https://ineskarlina15.github.io/github-arcade/) -->
-![Profile Views](https://komarev.com/ghpvc/?username=ineskarlina15&style=flat-square&color=0969da)
-
-</div>
-
-<div align="center">
-
-![Pac-Man Contribution Animation](https://raw.githubusercontent.com/ineskarlina15/ineskarlina15/output/pacman-contribution-graph-dark.svg)
-
+  <img src="./assets/banner.png" alt="Ines Karlina - Backend and Fullstack Developer" width="100%" />
+  <br /><br />
+  <a href="https://github.com/ineskarlina15" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=light" height="36" alt="GitHub" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="36" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:nesikarlina344@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="36" alt="Email" /></a>
+  <br /><br />
+  <a href="https://ineskarlina15.github.io/github-arcade/" target="_blank"><img src="https://img.shields.io/badge/Play-Developer_Arcade-6B7F5E?style=flat-square&logo=github&logoColor=white" alt="Developer Arcade" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ineskarlina15&style=flat-square&color=8D6E63" alt="Profile Views" />
 </div>
 
 ## About
 
-I'm a developer focused on **backend and fullstack web development**, working toward a career as a **Software Engineer**. I enjoy designing structured backend logic, working with databases, and building clean web interfaces.
+I'm **Ines Karlina**, a developer focused on **backend and fullstack web development**, working toward a career as a **Software Engineer**. I enjoy designing structured backend logic, working with databases, and building clean, reliable web interfaces.
 
 - **Target Roles:** Junior Backend Developer / Junior Fullstack Developer
 - **Primary Stack:** Go, Java, C, JavaScript, React
@@ -28,15 +22,15 @@ I'm a developer focused on **backend and fullstack web development**, working to
 
 ## Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Backend & Systems** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) |
-| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=go,java,c,js,react,html,css,git,github&theme=light" alt="Tech Stack: Go, Java, C, JavaScript, React, HTML5, CSS3, Git, GitHub" />
+</div>
 
 ## GitHub Statistics
 
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=ineskarlina15&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ineskarlina15&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=ineskarlina15&show_icons=true&bg_color=FAF6F0&title_color=3E2723&text_color=5D4037&icon_color=8D6E63&hide_border=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ineskarlina15&layout=compact&bg_color=FAF6F0&title_color=3E2723&text_color=5D4037&icon_color=8D6E63&hide_border=true" alt="Top Languages" />
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/ineskarlina15/ineskarlina15/output/pacman-contribution-graph-dark.svg" alt="Contribution Animation" />
 </div>
