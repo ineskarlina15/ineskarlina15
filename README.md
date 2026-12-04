@@ -26,11 +26,10 @@ I'm **Ines Karlina**, a developer focused on **backend and fullstack web develop
   <img src="https://skillicons.dev/icons?i=go,java,c,js,react,html,css,git,github&theme=light" alt="Tech Stack: Go, Java, C, JavaScript, React, HTML5, CSS3, Git, GitHub" />
 </div>
 
-## GitHub Statistics
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/ineskarlina15/ineskarlina15/output/pacman-contribution-graph-dark.svg" alt="Contribution Animation" />
   <img height="175" src="https://github-stats-extended.vercel.app/api?username=ineskarlina15&show_icons=true&bg_color=FAF6F0&title_color=3E2723&text_color=5D4037&icon_color=8D6E63&hide_border=true" alt="GitHub Stats" />
   <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ineskarlina15&layout=compact&bg_color=FAF6F0&title_color=3E2723&text_color=5D4037&icon_color=8D6E63&hide_border=true" alt="Top Languages" />
   <br /><br />
-  <img src="https://raw.githubusercontent.com/ineskarlina15/ineskarlina15/output/pacman-contribution-graph-dark.svg" alt="Contribution Animation" />
 </div>
